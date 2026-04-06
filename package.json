@@ -1,0 +1,44 @@
+{
+  "name": "ax25-ui-packet",
+  "version": "0.0.1",
+  "description": "Parse and build AX.25 Unnumbered Information (UI) frames with FCS, station addresses, and APRS-style path helpers.",
+  "keywords": [
+    "ax25",
+    "packet",
+    "aprs",
+    "amateur-radio",
+    "ham",
+    "ui-frame",
+    "crc"
+  ],
+  "license": "MIT",
+  "author": "white.dmitry@gmail.com",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.2"
+  }
+}
